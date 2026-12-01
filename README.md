@@ -2,11 +2,11 @@
 
 💻 Desenvolvedora Full Stack na Zukkin, empresa de inteligência de preços para o varejo. Trabalho com Node.js, PHP, React e React Native.
 
-## O que eu faço hoje
+## O que eu faço
 
-- 🤖 **ZRobot**: web scraping com Node.js, Express e Puppeteer que coleta cerca de 200 mil preços por dia em mais de 700 sites
-- 📱 **ZGO**: app em React Native com Expo, com modo offline e mais de 7 mil downloads
-- 🧠 **IA aplicada**: criei uma auditoria com IA que reduziu em 78% o tempo da auditoria de qualidade
+- 🤖 Web scraping e automações em larga escala com Node.js, Express e Puppeteer
+- 📱 Apps em React Native com Expo, do desenvolvimento à publicação na Play Store e na App Store
+- 🧠 Soluções com IA aplicada para automatizar processos
 
 ## Tecnologias e ferramentas
 
